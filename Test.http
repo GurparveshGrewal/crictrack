@@ -1,0 +1,28 @@
+### GET request to example server
+POST  http://localhost:5158/api/matches
+Content-Type: application/json
+
+{
+  "teamAId": 10,
+  "teamBId": 20
+}
+
+###
+GET http://localhost:5158/api/matches/8d0b349a-9c40-4670-b60c-fbc8f34823dw7
+
+###
+POST http://localhost:5158/api/matches/8d0b349a-9c40-4670-b60c-fbc8f34823d7/start
+Content-Type: application/json
+
+###
+POST http://localhost:5158/api/matches/8d0b349a-9c40-4670-b60c-fbc8f34823d7/start
+Content-Type: application/json
+
+###
+POST http://localhost:5158/api/matches/d5e6d135-2ca5-47d4-ab87-f3ebc7775021/conductToss
+Content-Type: application/json
+
+{
+  "winningTeamId": 11,
+  "decision": 1
+}
